@@ -4,6 +4,8 @@ from django.contrib.auth.decorators import login_required
 from django.shortcuts import render, redirect
 from django.contrib.auth import login
 from .forms import UserRegisterForm
+from django.contrib.auth.decorators import login_required, permission_required
+
 
 
 def register(request):
